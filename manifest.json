@@ -1,0 +1,31 @@
+{
+  "name": "Conscious Life Tracker",
+  "short_name": "Conscious Life",
+  "description": "Habit tracker for a conscious daily routine \u2014 morning & night routines, goals and analysis.",
+  "start_url": "./index.html#routines",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0a120d",
+  "theme_color": "#0b100d",
+  "icons": [
+    {
+      "src": "icon-192.png?v=lotus",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png?v=lotus",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable.png?v=lotus",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
